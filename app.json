@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "LingoFlow",
+    "slug": "language-translator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow LingoFlow to access your microphone.",
+          "speechRecognitionPermission": "Allow LingoFlow to recognize your speech."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Allow LingoFlow to recognize your speech.",
+        "NSMicrophoneUsageDescription": "Allow LingoFlow to access your microphone."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.shehuadam100.languagetranslator"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4d52733f-6106-402c-8ff7-49ff5ffae528"
+      }
+    }
+  }
+}
